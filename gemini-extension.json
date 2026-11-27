@@ -1,0 +1,10 @@
+{
+  "name": "hummingville",
+  "version": "1.0.0",
+  "description": "Music for ear and voice: music lessons, free music tools and a daily music puzzle.",
+  "mcpServers": {
+    "hummingville": {
+      "httpUrl": "https://hummingville.com/mcp"
+    }
+  }
+}
