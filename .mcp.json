@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hummingville": {
+      "type": "http",
+      "url": "https://hummingville.com/mcp"
+    }
+  }
+}
